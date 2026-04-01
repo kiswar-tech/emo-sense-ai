@@ -1,0 +1,14 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; color: white; }
+body { background: radial-gradient(circle at center, #1a1b3c, #0a0a1a); height: 100vh; display: flex; justify-content: center; align-items: center; }
+.glass-card { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(16px); border: 1px solid rgba(0, 255, 255, 0.2); box-shadow: 0 0 30px rgba(0, 255, 255, 0.1); border-radius: 20px; padding: 40px; width: 450px; text-align: center; }
+.glass-input { width: 100%; padding: 15px; margin-bottom: 15px; background: rgba(0, 0, 0, 0.3); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; outline: none; transition: 0.3s; }
+.glass-input:focus { border-color: #00ffff; }
+.options { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 25px; color: #a0a0b0; }
+.options a { color: #00ffff; text-decoration: none; }
+.glow-btn { width: 100%; padding: 15px; background: linear-gradient(90deg, #00ffff 0%, #0088ff 100%); border: none; border-radius: 8px; font-weight: bold; cursor: pointer; box-shadow: 0 0 15px rgba(0, 255, 255, 0.4); margin-bottom: 25px; transition: 0.3s; color: #000; }
+.glow-btn:hover { box-shadow: 0 0 25px rgba(0, 255, 255, 0.7); }
+.social-login { display: flex; gap: 10px; margin-bottom: 20px; }
+.social-btn { flex: 1; padding: 12px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; cursor: pointer; transition: 0.3s; }
+.social-btn:hover { background: rgba(255,255,255,0.1); }
+.signup-link { font-size: 13px; color: #a0a0b0; }
+.signup-link a { color: #00ffff; text-decoration: none; font-weight: bold; }
